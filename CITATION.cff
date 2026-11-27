@@ -3,9 +3,15 @@ message: "If you use this code or experimental benchmark, please cite the accomp
 title: "RP-ADA: Region-Prototype Active Domain Adaptation for Lightweight Cross-Regional Open-Pit Mining Semantic Segmentation"
 type: software
 authors:
-  - family-names: "[First Author Family Name]"
-    given-names: "[First Author Given Name]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Jiang"
+    given-names: "Mingxuan"
+    orcid: "https://orcid.org/0009-0005-3100-2580"
+  - family-names: "Li"
+    given-names: "Jielin"
+    orcid: "https://orcid.org/0009-0005-5100-2502"
+  - family-names: "Yang"
+    given-names: "Chengye"
+    orcid: "https://orcid.org/0009-0007-9040-2837"
 version: 1.0.0
 date-released: 2026-11-27
 license: MIT
