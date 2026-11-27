@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or experimental benchmark, please cite the accompanying manuscript."
+title: "RP-ADA: Region-Prototype Active Domain Adaptation for Lightweight Cross-Regional Open-Pit Mining Semantic Segmentation"
+type: software
+authors:
+  - family-names: "[First Author Family Name]"
+    given-names: "[First Author Given Name]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "[GitHub Repository URL]"
+keywords:
+  - open-pit mining
+  - remote sensing
+  - active domain adaptation
+  - semantic segmentation
+  - SegFormer-B0

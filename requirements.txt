@@ -1,0 +1,9 @@
+# Core Python dependencies for RP-ADA (replace with local requirements_frozen.txt for exact patch versions)
+torch>=2.5.0
+torchvision>=0.20.0
+transformers>=4.44.0
+numpy>=1.26.0
+scipy>=1.11.0
+pandas>=2.1.0
+pillow>=10.0.0
+matplotlib>=3.8.0

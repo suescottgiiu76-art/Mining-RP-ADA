@@ -1,0 +1,6 @@
+﻿comparison,n_pairs,mine_IoU_delta_pp,mine_IoU_wins,mine_IoU_wilcoxon_p,boundary_F1_delta_pp,boundary_F1_wins,boundary_F1_wilcoxon_p
+RP-ADA vs S0,18,20.5254,18,8e-06,10.9148,18,8e-06
+RP-ADA vs RIPU-Lite,18,23.989,18,8e-06,10.638,18,8e-06
+RP-ADA vs Entropy-Region,18,6.5754,17,0.000671,2.7484,18,8e-06
+RP-ADA vs RIPU-Region,18,5.5177,13,0.026848,1.6923,13,0.010406
+RP-ADA vs Random-Region,18,0.2431,11,0.495079,1.2921,17,3.8e-05
